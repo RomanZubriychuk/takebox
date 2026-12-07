@@ -4,11 +4,16 @@ cd "$(dirname "$0")"
 
 APP="build/VO Recorder.app"
 WORK="build/work"
-rm -rf "$APP" "$WORK"
+VERSION=$(/usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" Info.plist)
+ZIP="build/VO-Recorder-$VERSION.zip"
+rm -rf "$APP" "$WORK" "$ZIP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources" "$WORK/AppIcon.iconset"
 
-swiftc -O -swift-version 5 -parse-as-library -target arm64-apple-macos14.0 \
-    -o "$APP/Contents/MacOS/VORecorder" Sources/*.swift
+for arch in arm64 x86_64; do
+    swiftc -O -swift-version 5 -parse-as-library -target "$arch-apple-macos14.0" \
+        -o "$WORK/VORecorder-$arch" Sources/*.swift
+done
+lipo -create "$WORK/VORecorder-arm64" "$WORK/VORecorder-x86_64" -output "$APP/Contents/MacOS/VORecorder"
 
 swiftc -O -o "$WORK/make_icon" tools/make_icon.swift
 "$WORK/make_icon" "$WORK/icon_1024.png"
@@ -24,4 +29,5 @@ cp -R Resources/*.lproj "$APP/Contents/Resources/"
 # A real identity keeps the microphone permission across rebuilds; ad-hoc signing would ask again each time.
 IDENTITY="${SIGN_IDENTITY:-$(security find-identity -v -p codesigning | awk '/Apple Development/ {print $2; exit}')}"
 codesign --force --sign "${IDENTITY:--}" "$APP"
-echo "Built $APP"
+ditto -c -k --keepParent "$APP" "$ZIP"
+echo "Built $APP and $ZIP"
