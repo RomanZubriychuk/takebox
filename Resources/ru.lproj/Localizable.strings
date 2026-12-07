@@ -1,0 +1,54 @@
+/* Header */
+"No folder selected" = "Папка не выбрана";
+"unavailable" = "недоступна";
+"Choose Folder…" = "Выбрать папку…";
+"Open folder in Finder" = "Открыть папку в Finder";
+"Microphone" = "Микрофон";
+"No microphones" = "Нет микрофонов";
+"No microphone access. Allow it for VO Recorder in System Settings." = "Нет доступа к микрофону. Разрешите его для VO Recorder в настройках.";
+"Open Settings" = "Открыть настройки";
+
+/* Recorder */
+"Saving…" = "Сохраняю…";
+"Choose a folder" = "Выберите папку";
+"Ready to record" = "Готово к записи";
+"next file: %@" = "следующий файл: %@";
+"Clipping: lower the gain on the receiver" = "Перегруз: уменьшите усиление на ресивере";
+"Keep peaks around −12…−6 dB" = "Пики лучше держать около −12…−6 dB";
+"Stop recording (R)" = "Остановить запись (R)";
+"Record (R)" = "Записать (R)";
+"Stop recording" = "Остановить запись";
+"Record" = "Записать";
+"Input level" = "Уровень входа";
+"silence" = "тишина";
+
+/* Takes */
+"Choose the folder where your takes will be saved." = "Выберите папку, куда будут сохраняться дубли.";
+"No takes yet" = "Пока нет записей";
+"Press R or the red button to record your first take." = "Нажмите R или красную кнопку, чтобы записать первый дубль.";
+"Play" = "Прослушать";
+"Stop" = "Остановить";
+"Play %@" = "Прослушать %@";
+"Stop %@" = "Остановить %@";
+"Delete %@" = "Удалить %@";
+"Show in Finder" = "Показать в Finder";
+"Move to Trash" = "Переместить в корзину";
+
+/* Footer */
+"Space" = "Пробел";
+"record / stop" = "запись / стоп";
+"play" = "прослушать";
+"to Trash" = "в корзину";
+"Takes: %lld" = "Дублей: %lld";
+
+/* Messages */
+"Something went wrong" = "Что-то пошло не так";
+"Choose" = "Выбрать";
+"Folder where takes are saved" = "Папка, куда сохранять дубли";
+"Choose a folder first." = "Сначала выберите папку.";
+"Folder is unavailable: %@" = "Папка недоступна: %@";
+"Microphone not found. Connect the receiver and pick it in the list." = "Микрофон не найден. Подключите ресивер и выберите его в списке.";
+"Recording stopped unexpectedly: %@" = "Запись прервалась: %@";
+"Take saved, but not converted to mono: %@" = "Запись сохранена, но не сведена в моно: %@";
+"Could not play the take: %@" = "Не удалось воспроизвести: %@";
+"Could not move to Trash: %@" = "Не удалось переместить в корзину: %@";

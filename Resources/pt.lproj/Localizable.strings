@@ -1,0 +1,54 @@
+/* Header */
+"No folder selected" = "Nenhuma pasta selecionada";
+"unavailable" = "indisponível";
+"Choose Folder…" = "Escolher pasta…";
+"Open folder in Finder" = "Abrir pasta no Finder";
+"Microphone" = "Microfone";
+"No microphones" = "Nenhum microfone";
+"No microphone access. Allow it for VO Recorder in System Settings." = "Sem acesso ao microfone. Permita o acesso do VO Recorder nos Ajustes do Sistema.";
+"Open Settings" = "Abrir Ajustes";
+
+/* Recorder */
+"Saving…" = "Salvando…";
+"Choose a folder" = "Escolha uma pasta";
+"Ready to record" = "Pronto para gravar";
+"next file: %@" = "próximo arquivo: %@";
+"Clipping: lower the gain on the receiver" = "Saturação: diminua o ganho no receptor";
+"Keep peaks around −12…−6 dB" = "Mantenha os picos entre −12 e −6 dB";
+"Stop recording (R)" = "Parar gravação (R)";
+"Record (R)" = "Gravar (R)";
+"Stop recording" = "Parar gravação";
+"Record" = "Gravar";
+"Input level" = "Nível de entrada";
+"silence" = "silêncio";
+
+/* Takes */
+"Choose the folder where your takes will be saved." = "Escolha a pasta onde os takes serão salvos.";
+"No takes yet" = "Nenhum take ainda";
+"Press R or the red button to record your first take." = "Pressione R ou o botão vermelho para gravar o primeiro take.";
+"Play" = "Reproduzir";
+"Stop" = "Parar";
+"Play %@" = "Reproduzir %@";
+"Stop %@" = "Parar %@";
+"Delete %@" = "Apagar %@";
+"Show in Finder" = "Mostrar no Finder";
+"Move to Trash" = "Mover para o Lixo";
+
+/* Footer */
+"Space" = "Espaço";
+"record / stop" = "gravar / parar";
+"play" = "reproduzir";
+"to Trash" = "para o Lixo";
+"Takes: %lld" = "Takes: %lld";
+
+/* Messages */
+"Something went wrong" = "Algo deu errado";
+"Choose" = "Escolher";
+"Folder where takes are saved" = "Pasta onde os takes são salvos";
+"Choose a folder first." = "Escolha uma pasta primeiro.";
+"Folder is unavailable: %@" = "A pasta está indisponível: %@";
+"Microphone not found. Connect the receiver and pick it in the list." = "Microfone não encontrado. Conecte o receptor e escolha-o na lista.";
+"Recording stopped unexpectedly: %@" = "A gravação foi interrompida: %@";
+"Take saved, but not converted to mono: %@" = "O take foi salvo, mas não foi convertido para mono: %@";
+"Could not play the take: %@" = "Não foi possível reproduzir o take: %@";
+"Could not move to Trash: %@" = "Não foi possível mover para o Lixo: %@";
